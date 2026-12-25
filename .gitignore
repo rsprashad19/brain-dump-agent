@@ -1,0 +1,23 @@
+# Secret API keys (NEVER commit)
+.env
+.env.*
+!.env.example
+
+# Python environment & cache
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Node / frontend (in case you add one later)
+node_modules/
+dist/
+
+# Test audio recordings
+*.wav
+*.mp3
+*.m4a
+
+# OS clutter
+.DS_Store
+Thumbs.db
